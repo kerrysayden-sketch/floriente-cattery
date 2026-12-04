@@ -28,6 +28,8 @@ const testimonials = defineCollection({
     owner: z.string(),
     kitten: z.string(),
     photo: z.string().nullable(),
+    // Alt text when the photo shows only the animals; defaults to the owner's name.
+    photoAlt: z.string().optional(),
     order: z.number(),
     // "owner" keeps the legacy single-owner caption; "family" is for a couple
     // or household, where a singular "Owner of" would misattribute.

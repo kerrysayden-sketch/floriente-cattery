@@ -2,7 +2,7 @@
 articleSlug: "floriente-cattery-reviews"
 lang: "pl"
 title: "Nasze rodziny: Historie i opinie właścicieli kociaków Floriente"
-description: "Prawdziwe opinie o hodowli Floriente: siedem rodzin, osiem kociaków orientalnych — dlaczego wybrali rasę i jak przebiegła adaptacja."
+description: "Prawdziwe opinie o hodowli Floriente: osiem rodzin, dziesięć kociaków orientalnych — dlaczego wybrali rasę i jak przebiegła adaptacja."
 category: "Życie w Floriente"
 publishDate: "2026-06-17"
 ogImage: "/images/blog/floriente-cattery-reviews.webp"
@@ -11,6 +11,21 @@ ogImage: "/images/blog/floriente-cattery-reviews.webp"
 Poniżej — opinie rodzin, które zabrały do domu kocięta z Floriente, ich własnymi słowami.
 
 Hodowli nie sprawdza się po jej własnych słowach. Sprawdza się przez ludzi, którzy już przeszli tę drogę — podjęli decyzję i przywieźli kociaka do domu.
+
+<h2 id="milky-and-ash" class="scroll-mt-28">Jurij — rodzina Milky i Ash</h2>
+
+<div class="not-prose my-8 flex flex-col sm:flex-row gap-5 sm:gap-6">
+<img src="/images/family/testimonial-milky-ash.webp" width="96" height="96" alt="Dwa koty pod szarym kocem: szary o żółtozielonych oczach i jasny z ciemnym pyszczkiem i niebieskimi oczami" loading="lazy" decoding="async" class="w-24 h-24 shrink-0 rounded-full object-cover border-2 border-accent-gold/20">
+<div class="flex-1 min-w-0">
+<blockquote class="border-l-4 border-gold pl-5 italic text-dark-soft text-base leading-relaxed space-y-3">
+<p>Dzień dobry! Kupiłem od Elwiry dwa koty orientalne i jestem bardzo zadowolony.</p>
+<p>Jeden kot ma na imię Milky, drugi — Ash. Koty są bardzo mądre, skore do zabawy, niesamowicie czułe i, oczywiście, rasowe.</p>
+<p>Szczerze polecam Elwirę! Jest prawdziwą profesjonalistką i mistrzynią swojego fachu. Jej troska nie kończy się w chwili zakupu — towarzyszy swoim pupilom przez całe ich życie. W każdej sprawie zawsze można się do niej zwrócić: Elwira jest cały czas w kontakcie i zawsze gotowa pomóc, w czym tylko może.</p>
+<p>Podsumowując, bardzo się cieszę, że poznałem Elwirę, i z całego serca polecam kupować zwierzęta właśnie u niej.</p>
+<p>Dziękuję wszystkim!</p>
+</blockquote>
+</div>
+</div>
 
 <h2 id="alexander-and-tatiana" class="scroll-mt-28">Aleksander i Tatiana — rodzina Cai i Cia</h2>
 

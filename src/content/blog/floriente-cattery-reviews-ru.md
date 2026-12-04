@@ -2,7 +2,7 @@
 articleSlug: "floriente-cattery-reviews"
 lang: "ru"
 title: "Наши семьи: истории и отзывы владельцев котят Floriente"
-description: "Реальные отзывы о питомнике Floriente: семь семей, восемь ориентальных котят — почему выбрали породу и как прошла адаптация."
+description: "Реальные отзывы о питомнике Floriente: восемь семей, десять ориентальных котят — почему выбрали породу и как прошла адаптация."
 category: "Жизнь в Floriente"
 publishDate: "2026-06-17"
 ogImage: "/images/blog/floriente-cattery-reviews.webp"
@@ -11,6 +11,21 @@ ogImage: "/images/blog/floriente-cattery-reviews.webp"
 Ниже — отзывы семей, которые забрали домой котят Floriente, — их собственными словами.
 
 Питомник не проверяют по его собственным словам. Его проверяют через людей, которые уже прошли этот путь — приняли решение и привезли котёнка домой.
+
+<h2 id="milky-and-ash" class="scroll-mt-28">Юрий — семья Милки и Аша</h2>
+
+<div class="not-prose my-8 flex flex-col sm:flex-row gap-5 sm:gap-6">
+<img src="/images/family/testimonial-milky-ash.webp" width="96" height="96" alt="Два кота под серым пледом: серый с жёлто-зелёными глазами и светлый с тёмной мордочкой и голубыми глазами" loading="lazy" decoding="async" class="w-24 h-24 shrink-0 rounded-full object-cover border-2 border-accent-gold/20">
+<div class="flex-1 min-w-0">
+<blockquote class="border-l-4 border-gold pl-5 italic text-dark-soft text-base leading-relaxed space-y-3">
+<p>Здравствуйте! Покупал у Эльвиры двух ориентальных котов и остался очень доволен.</p>
+<p>Одного кота зовут Милки, второго — Аш. Коты очень умные, игривые, невероятно любвеобильные и, конечно же, чистокровные.</p>
+<p>Искренне рекомендую Эльвиру! Она настоящий профессионал и мастер своего дела. Её забота не заканчивается в момент покупки — она сопровождает своих питомцев на протяжении всей их жизни. По любым вопросам всегда можно обратиться к ней: Эльвира постоянно на связи и всегда готова помочь, чем сможет.</p>
+<p>В общем, я очень рад, что познакомился с Эльвирой, и от всей души рекомендую приобретать животных именно у неё.</p>
+<p>Всем спасибо!</p>
+</blockquote>
+</div>
+</div>
 
 <h2 id="alexander-and-tatiana" class="scroll-mt-28">Александр и Татьяна — семья Cai и Cia</h2>
 

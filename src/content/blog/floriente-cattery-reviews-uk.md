@@ -2,7 +2,7 @@
 articleSlug: "floriente-cattery-reviews"
 lang: "uk"
 title: "Наші родини: Історії та відгуки власників кошенят Floriente"
-description: "Реальні відгуки про розплідник Floriente: сім родин, вісім орієнтальних кошенят — чому обрали породу і як пройшла адаптація."
+description: "Реальні відгуки про розплідник Floriente: вісім родин, десять орієнтальних кошенят — чому обрали породу і як пройшла адаптація."
 category: "Життя у Floriente"
 publishDate: "2026-06-17"
 ogImage: "/images/blog/floriente-cattery-reviews.webp"
@@ -11,6 +11,21 @@ ogImage: "/images/blog/floriente-cattery-reviews.webp"
 Нижче — відгуки родин, які забрали додому кошенят Floriente, — їхніми власними словами.
 
 Розплідник не перевіряють за його власними словами. Його перевіряють через людей, які вже пройшли цей шлях — ухвалили рішення і привезли кошеня додому.
+
+<h2 id="milky-and-ash" class="scroll-mt-28">Юрій — родина Мілкі та Аша</h2>
+
+<div class="not-prose my-8 flex flex-col sm:flex-row gap-5 sm:gap-6">
+<img src="/images/family/testimonial-milky-ash.webp" width="96" height="96" alt="Два коти під сірим пледом: сірий із жовто-зеленими очима і світлий із темною мордочкою та блакитними очима" loading="lazy" decoding="async" class="w-24 h-24 shrink-0 rounded-full object-cover border-2 border-accent-gold/20">
+<div class="flex-1 min-w-0">
+<blockquote class="border-l-4 border-gold pl-5 italic text-dark-soft text-base leading-relaxed space-y-3">
+<p>Вітаю! Купував у Ельвіри двох орієнтальних котів і залишився дуже задоволеним.</p>
+<p>Одного кота звуть Мілкі, другого — Аш. Коти дуже розумні, грайливі, неймовірно ласкаві і, звісно ж, чистокровні.</p>
+<p>Щиро рекомендую Ельвіру! Вона справжній професіонал і майстер своєї справи. Її турбота не закінчується в момент купівлі — вона супроводжує своїх улюбленців протягом усього їхнього життя. З будь-яких питань завжди можна звернутися до неї: Ельвіра постійно на зв'язку і завжди готова допомогти, чим зможе.</p>
+<p>Загалом я дуже радий, що познайомився з Ельвірою, і від усієї душі рекомендую купувати тварин саме в неї.</p>
+<p>Усім дякую!</p>
+</blockquote>
+</div>
+</div>
 
 <h2 id="alexander-and-tatiana" class="scroll-mt-28">Олександр і Тетяна — родина Cai і Cia</h2>
 

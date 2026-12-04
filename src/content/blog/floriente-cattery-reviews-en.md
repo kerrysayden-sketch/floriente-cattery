@@ -2,7 +2,7 @@
 articleSlug: "floriente-cattery-reviews"
 lang: "en"
 title: "Our Families: Stories and Reviews from Floriente Kitten Owners"
-description: "Real Floriente Cattery reviews: seven families, eight Oriental kittens — why they chose the breed and how adaptation went."
+description: "Real Floriente Cattery reviews: eight families, ten Oriental kittens — why they chose the breed and how adaptation went."
 category: "Life at Floriente"
 publishDate: "2026-06-17"
 ogImage: "/images/blog/floriente-cattery-reviews.webp"
@@ -11,6 +11,21 @@ ogImage: "/images/blog/floriente-cattery-reviews.webp"
 Below are reviews from families who took Floriente kittens home, in their own words.
 
 You don't verify a cattery by its own words. You verify it through the people who've already walked the path — made the decision and brought the kitten home.
+
+<h2 id="milky-and-ash" class="scroll-mt-28">Yuri — the family of Milky and Ash</h2>
+
+<div class="not-prose my-8 flex flex-col sm:flex-row gap-5 sm:gap-6">
+<img src="/images/family/testimonial-milky-ash.webp" width="96" height="96" alt="Two cats under a grey blanket: a grey cat with yellow-green eyes and a light-coated cat with a dark face and blue eyes" loading="lazy" decoding="async" class="w-24 h-24 shrink-0 rounded-full object-cover border-2 border-accent-gold/20">
+<div class="flex-1 min-w-0">
+<blockquote class="border-l-4 border-gold pl-5 italic text-dark-soft text-base leading-relaxed space-y-3">
+<p>Hello! I bought two Oriental cats from Elvira and was very pleased.</p>
+<p>One of the cats is called Milky and the other Ash. They are very clever, playful, incredibly affectionate and, of course, purebred.</p>
+<p>I sincerely recommend Elvira! She is a true professional and a master of her craft. Her care doesn't end at the moment of purchase — she looks out for her pets throughout their whole lives. You can always turn to her with any question: Elvira is always reachable and always ready to help in any way she can.</p>
+<p>All in all, I'm very glad I got to know Elvira, and I wholeheartedly recommend her as the one to buy animals from.</p>
+<p>Thank you all!</p>
+</blockquote>
+</div>
+</div>
 
 <h2 id="alexander-and-tatiana" class="scroll-mt-28">Alexander and Tatiana — the family of Cai and Cia</h2>
 

@@ -2,7 +2,7 @@
 articleSlug: "floriente-cattery-reviews"
 lang: "de"
 title: "Unsere Familien: Geschichten und Erfahrungsberichte der Halter von Floriente-Kätzchen"
-description: "Echte Floriente Cattery Erfahrungen: sieben Familien, acht orientalische Kätzchen — warum sie die Rasse wählten und wie die Eingewöhnung wirklich lief."
+description: "Echte Floriente Cattery Erfahrungen: acht Familien, zehn orientalische Kätzchen — warum sie die Rasse wählten und wie die Eingewöhnung wirklich lief."
 category: "Leben bei Floriente"
 publishDate: "2026-06-17"
 ogImage: "/images/blog/floriente-cattery-reviews.webp"
@@ -11,6 +11,21 @@ ogImage: "/images/blog/floriente-cattery-reviews.webp"
 Hier finden Sie Erfahrungsberichte von Familien, die ein Kätzchen von Floriente zu sich geholt haben — in ihren eigenen Worten.
 
 Eine Zucht beurteilt man nicht nach ihren eigenen Worten. Man beurteilt sie anhand der Menschen, die diesen Weg bereits gegangen sind — die Entscheidung getroffen und das Kätzchen nach Hause gebracht haben.
+
+<h2 id="milky-and-ash" class="scroll-mt-28">Juri — die Familie von Milky und Ash</h2>
+
+<div class="not-prose my-8 flex flex-col sm:flex-row gap-5 sm:gap-6">
+<img src="/images/family/testimonial-milky-ash.webp" width="96" height="96" alt="Zwei Katzen unter einer grauen Decke: eine graue mit gelbgrünen Augen und eine helle mit dunklem Gesicht und blauen Augen" loading="lazy" decoding="async" class="w-24 h-24 shrink-0 rounded-full object-cover border-2 border-accent-gold/20">
+<div class="flex-1 min-w-0">
+<blockquote class="border-l-4 border-gold pl-5 italic text-dark-soft text-base leading-relaxed space-y-3">
+<p>Guten Tag! Ich habe bei Elvira zwei Orientalen gekauft und bin sehr zufrieden.</p>
+<p>Der eine heißt Milky, der andere Ash. Die Katzen sind sehr klug, verspielt, unglaublich liebevoll und natürlich reinrassig.</p>
+<p>Elvira kann ich aufrichtig empfehlen! Sie ist ein echter Profi und eine Meisterin ihres Fachs. Ihre Fürsorge endet nicht mit dem Kauf — sie begleitet ihre Tiere ihr ganzes Leben lang. Mit allen Fragen kann man sich jederzeit an sie wenden: Elvira ist ständig erreichbar und immer bereit zu helfen, wo sie kann.</p>
+<p>Alles in allem bin ich sehr froh, Elvira kennengelernt zu haben, und empfehle von ganzem Herzen, Tiere gerade bei ihr zu kaufen.</p>
+<p>Vielen Dank an alle!</p>
+</blockquote>
+</div>
+</div>
 
 <h2 id="alexander-and-tatiana" class="scroll-mt-28">Alexander und Tatiana — die Familie von Cai und Cia</h2>
 
